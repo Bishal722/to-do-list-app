@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663361394359",
+    "project_id": "todo-flutter-app-b2adc",
+    "storage_bucket": "todo-flutter-app-b2adc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663361394359:android:17793936143c02ff119f32",
+        "android_client_info": {
+          "package_name": "com.example.todo_list_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDA0j5MPZT7FdFtNjLjKGde7FKAC1Q9es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
